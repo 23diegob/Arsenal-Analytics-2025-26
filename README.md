@@ -1,6 +1,6 @@
 # Arsenal Analytics | Temporada 2025/26 
 
-!\[Dashboard Arsenal Analytics](images/dashboard\_final.png)
+![Dashboard Arsenal Analytics](images/dashboard_final.png)
 
 ## Sobre o projeto
 
